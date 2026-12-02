@@ -2,8 +2,16 @@
 
 > Defintion: Function calling aka tool calling is a capability that allows an LLM to connect with external tools, APIs and code by outputting structured requests instead of plain text.
 
+The model never executes the function itself, it only outputs a structured request (JSON) with the function name & argument and the code runs it. 
 
 ![alt text](image.png)
+
+
+
+
+
+
+
 
 ### Open Questions :
 
@@ -16,6 +24,3 @@
 4. Does parsing works the same from LLM provided Data?
 
 5. Assuming "..."  means that the program runs indefinitily or unitl program ends.
-
-
-
